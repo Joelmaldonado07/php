@@ -1,0 +1,2 @@
+ <!-- 8. Bucle while -->
+ <?php $i = 1; while ($i <= 5) { echo "Contador: $i <br>"; $i++; } ?>
